@@ -1,0 +1,10 @@
+authors:
+- handle: '@BCSecurity'
+  link: https://bc-security.org
+  name: BC Security
+description: PowerUp privilege escalation modules (Will Schroeder)
+module_source_dir: module_source
+modules_dir: modules
+name: powershell-powerup
+plugin_api: 1
+version: 1.0.0
