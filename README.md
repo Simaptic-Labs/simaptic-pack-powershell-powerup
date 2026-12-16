@@ -1,4 +1,4 @@
-# empire-pack-powershell-powerup
+# simaptic-pack-powershell-powerup
 
 PowerUp privilege escalation modules (Will Schroeder)
 
