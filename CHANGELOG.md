@@ -5,6 +5,13 @@ All notable changes to `simaptic-pack-powershell-powerup` are documented here, i
 [semver](https://semver.org): patch for a module fix, minor for a new module or
 option, major for a removed or renamed module or a removed option.
 
+## [1.0.3]
+
+### Fixed
+
+- Every module loads on Simaptic CE. In 1.0.1, 3 of its 8 modules were skipped at
+  install, because they import the old `empire` package.
+
 ## [1.0.1]
 
 ### Changed
